@@ -20,3 +20,14 @@
 | userId      | integer      | not null, foreign key |
 | createdAt   | timestampz   | not null              |
 | updatedAt   | timestampz   | not null              |
+
+### Reviews
+| column      | data type    | details               |
+|-------------|--------------|-----------------------|
+| id          | integer      | not null, primary key |
+| rating      | integer      | not null              |
+| content     | text         |                       |
+| userId      | integer      | not null, foreign key |
+| drinkId     | integer      | not null, foreign key |
+| createdAt   | timestampz   | not null              |
+| updatedAt   | timestampz   | not null              |
