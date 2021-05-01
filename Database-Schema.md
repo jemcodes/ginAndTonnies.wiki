@@ -1,3 +1,7 @@
+## [🍹 View the delightfully colorful version here🍹](https://drawsql.app/jemcodes/diagrams/gin-and-tonnies-schema)
+
+## Current Features
+
 ### Users
 | column      | data type    | details               |
 |-------------|--------------|-----------------------|
@@ -31,3 +35,37 @@
 | drinkId     | integer      | not null, foreign key |
 | createdAt   | timestampz   | not null              |
 | updatedAt   | timestampz   | not null              |
+
+---
+
+## Future Features
+
+### Venues
+| column      | data type    | details               |
+|-------------|--------------|-----------------------|
+| id          | integer      | not null, primary key |
+| venueName   | varchar(100) | not null, unique      |
+| venueBio    | text         |                       |
+| venueImg    | text         | not null              |
+| userId      | integer      | not null, foreign key |
+| createdAt   | timestampz   | not null              |
+| updatedAt   | timestampz   | not null              |
+
+### Badges
+| column      | data type    | details               |
+|-------------|--------------|-----------------------|
+| id          | integer      | not null, primary key |
+| badgeName   | varchar(50)  | not null, unique      |
+| badgeImg    | text         | not null              |
+| badgeContent| text         | not null              |
+| createdAt   | timestampz   | not null              |
+| updatedAt   | timestampz   | not null              |
+
+### UserBadges
+| column      | data type    | details               |
+|-------------|--------------|-----------------------|
+| id          | integer      | not null, primary key |
+| userId      | integer      | not null, foreign key |
+| badgeId     | integer      | not null, foreign key |
+| createdAt   | timestamp    | not null              |
+| updatedAt   | timestamp    | not null              |
