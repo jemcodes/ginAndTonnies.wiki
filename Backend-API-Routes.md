@@ -18,8 +18,6 @@ A logged-in user should be able to do the following:
 
 * See a list of all reviews for a single drink: GET/api/drinks/:id/reviews
 
-* See a single review at a time: GET/api/drinks/:id/reviews/:id
-
 * Submit a form to create a new review: POST/api/drinks/:id/reviews
 
 * Submit a form to update an existing review: PUT/api/drinks/:id/reviews/:id
