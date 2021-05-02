@@ -1,0 +1,1 @@
+![Mock-ups generated in Adobe XD](https://github.com/jemcodes/ginAndTonnies/blob/main/frontend/public/images/XDMockups.png)
